@@ -1,28 +1,67 @@
-# Angular specific
+# Compilação Angular
 /dist/
 /out-tsc/
+/build/
 /tmp/
-/coverage/
-/e2e/test-output/
 /.angular/
-.angular/
 
-# Node modules and dependency files
+# Node.js
 /node_modules/
-/package-lock.json
-/yarn.lock
-
-# Environment files
-/.env
-
-# Angular CLI and build artefacts
-/.angular-cli.json
-/.ng/
-
-# TypeScript cache
-*.tsbuildinfo
 
 # Logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Ambiente
+.env
+.env.*.local
+
+# Compilados temporários
+*.tsbuildinfo
+
+# Testes
+/coverage/
+karma-*.log
+
+# Cache
+/.cache/
+.cache-loader/
+npm-cache/
+.yarn/cache/
+.pnpm-store/
+
+# Git
+.git/
+.git-credentials
+*.orig
+
+# Arquivos de build gerados
+*.tgz
+
+# Browserslist cache
+.browserslistrc
+browserslist
+
+# Angular Universal SSR
+/server/
+
+# VS Code settings (opcional)
+/.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+
